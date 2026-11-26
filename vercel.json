@@ -2,6 +2,18 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": false,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://x.ai/bot/G5Ao4Qzd2AFKPmN1LNAD4",
+      "statusCode": 302
+    },
+    {
+      "source": "/((?!go$|go/|stats$|api/).*)",
+      "destination": "https://x.ai/bot/G5Ao4Qzd2AFKPmN1LNAD4",
+      "statusCode": 302
+    }
+  ],
   "rewrites": [
     {
       "source": "/go/:slug",
