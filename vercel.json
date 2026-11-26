@@ -1,0 +1,27 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/go/:slug",
+      "destination": "/api/go?__slug=:slug"
+    },
+    {
+      "source": "/go/(.*)",
+      "destination": "/api/go?__slug=INVALID"
+    },
+    {
+      "source": "/go",
+      "destination": "/api/go?__slug=INVALID"
+    },
+    {
+      "source": "/stats",
+      "destination": "/api/stats"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/api/home"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "cerebro-go",
+  "private": true,
+  "type": "module",
+  "description": "Click-counting redirects for Cerebro 10ampro (cerebro.10am.pro)",
+  "scripts": { "test": "node test/local.mjs" }
+}
